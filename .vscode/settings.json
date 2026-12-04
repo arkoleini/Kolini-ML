@@ -29,5 +29,8 @@
     "markdown": false,
     "scminput": false,
     "python": true
-  }
+  },
+  "python.analysis.extraPaths": [
+    "./src/RND/RnD-Supervised/Practice/Ch08-TunePipeline-"
+  ]
 }
